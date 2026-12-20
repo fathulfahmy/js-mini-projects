@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Carousel Review</title>
+		<link rel="stylesheet" href="../styles.css" />
+		<script
+			src="https://kit.fontawesome.com/ee95c21cf6.js"
+			crossorigin="anonymous"
+		></script>
+	</head>
+	<body>
+		<nav class="bg-black text-white flex items-center justify-between">
+			<div class="font-bold p-6">Carousel Review</div>
+			<a href="../../index.html">
+				<span
+					class="hover:bg-slate-700 rounded-lg flex items-center justify-center p-3 mr-3"
+				>
+					<i class="fa-solid fa-house"></i>
+				</span>
+			</a>
+		</nav>
+		<main class="flex flex-wrap items-center justify-center mt-8 lg:mt-12">
+			<h2
+				class="w-full text-center font-extrabold text-3xl sm:text-4xl xl:text-5xl"
+			>
+				Our Reviews
+			</h2>
+			<section
+				class="transition-all shadow-xl border-slate-200 border-[1px] border-solid rounded-xl w-72 sm:w-96 mt-4 p-6"
+			>
+				<div class="flex justify-center my-4">
+					<img
+						class="rounded-full w-28 h-28 object-cover"
+						src="../assets/carousel-review/man-1.jpg"
+						id="avatar"
+					/>
+				</div>
+				<article>
+					<h4 class="font-bold text-xl" id="author">James Mitchell</h4>
+					<p class="font-bold text-blue-500" id="job">IT Manager</p>
+					<blockquote class="min-h-[180px] overflow-hidden" id="info">
+						Reliable IT experts. Their solutions streamline operations and
+						fortify cybersecurity. We've counted on them as a trusted, long-term
+						partner for years.
+					</blockquote>
+				</article>
+				<div class="flex justify-center mt-8 sm:mt-4 gap-1">
+					<button
+						class="bg-black hover:bg-slate-700 text-white rounded-lg px-4 py-2"
+						id="prev-button"
+					>
+						<i class="fa-solid fa-arrow-left"></i>
+					</button>
+					<button
+						class="bg-black hover:bg-slate-700 text-white rounded-lg px-4 py-2"
+						id="random-button"
+					>
+						Surprise me
+					</button>
+					<!-- random -->
+					<button
+						class="bg-black hover:bg-slate-700 text-white rounded-lg px-4 py-2"
+						id="next-button"
+					>
+						<i class="fa-solid fa-arrow-right"></i>
+					</button>
+				</div>
+			</section>
+		</main>
+		<script src="app.js"></script>
+	</body>
+</html>
